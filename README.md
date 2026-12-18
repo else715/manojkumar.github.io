@@ -1,14 +1,15 @@
-# Manojkumar Gurram - Portfolio
+# Manojkumar Gurram | Security portfolio
 
-Source for my personal portfolio website. The site introduces my background in security analysis and VAPT, selected projects, and research interests in explainable machine learning for threat detection.
+I work on application security, AI agents and explainable threat detection. The portfolio includes my experience at TraceNetwork and Chaitanya Cyber Strix, research, certifications and [printable résumé](resume.html).
 
-## Run locally
+## Featured projects
 
-This is a static website. Clone the repository and open `index.html` in a browser. The page loads Google Fonts from the web, so its typography may differ when offline.
+- [AI-enabled SIEM](https://github.com/else715/ai-siem-analyst) covers alert explanations and human approval for incident response.
+- [ARTEX integration](https://github.com/else715/artex-integration) documents my model integration work and includes a report review template.
+- [ReconAI](https://github.com/else715/reconai) describes a LangGraph project in development and how reviewers can handle conflicting asset records.
 
-## Contents
+## Preview locally
 
-- `index.html` — portfolio content and layout
-- CSS and JavaScript assets — styling and page interactions
+Open `index.html` in a browser. The site uses inline CSS and JavaScript, with Google Fonts loaded online. The FAQ runs in the browser. Open `resume.html` to print or save the résumé as a PDF.
 
-For current projects and profile details, visit [my GitHub profile](https://github.com/else715).
+[GitHub profile](https://github.com/else715) · [LinkedIn](https://www.linkedin.com/in/manoj-kumar-gurram-05166b255/)
