@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manojkumar Gurram's Homepage</title>
-<meta name="description" content="Manojkumar Gurram — Security Analyst (VAPT) and researcher in explainable, ML-driven threat detection. Hyderabad, India.">
+<title>Manojkumar Gurram | Application Security and AI Agents</title>
+<meta name="description" content="Security Analyst at TraceNetwork in Hyderabad. Explore my work in application security, LangGraph agents and explainable threat detection.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -306,7 +306,7 @@
       <span class="mail">✉ gurrammanoj2003 [at] gmail [dot] com</span>
       <a href="https://github.com/else715">GitHub</a>
       <a href="https://linkedin.com/in/manoj-kumar-gurram-05166b255/">LinkedIn</a>
-      <a href="Manojkumar_Gurram_Resume.pdf">Resume (PDF)</a>
+      <a href="resume.html">Printable résumé</a>
     </div>
   </aside>
 
@@ -314,12 +314,12 @@
   <main>
 
     <section id="about" class="about">
-      <p class="kicker">Research Vision</p>
-      <p class="vision">Making threat detection explainable, robust to unseen attacks, and usable by real SOC analysts</p>
-      <ul class="tags"><li>ML for Security</li><li>Graph-based IDS</li><li>Explainable AI</li><li>LLM Security</li><li>Offensive Security</li></ul>
+      <p class="kicker">Application security · AI agents</p>
+      <p class="vision">I build tools that help analysts trace an alert back to the evidence.</p>
+      <ul class="tags"><li>LangGraph</li><li>NVIDIA NIM</li><li>Application Security</li><li>Explainable AI</li><li>ELK</li></ul>
 
       <p>I am a <b>Security Analyst</b> at <b>TraceNetwork</b>, Hyderabad, where I run vulnerability assessments and penetration tests on client web applications, APIs and networks. Alongside work I am pursuing an <b>M.Tech in Computer Science &amp; Engineering</b> at <b>Chaitanya Bharathi Institute of Technology</b>.</p>
-      <p>My research sits where offensive practice meets machine learning. I study how <b>hybrid ML ensembles</b> (supervised, anomaly and graph-based models together) can catch attacks they were never trained on, and how to <b>explain each alert</b> in plain language so analysts can act on it. Having worked on both sides of security, first in a <b>SOC</b> and now in <b>VAPT</b>, I care about detection that holds up against real attackers and fits real analyst workflows.</p>
+      <p>As a SOC analyst, I often needed to explain why an alert mattered. That question now guides my work on <a href="#projects">AI agents for security teams</a>. My SIEM project connects threat intelligence to the events behind an alert. With ReconAI, I’m exploring how to preserve the source of each observation when records disagree.</p>
 
       <div class="highlights">
         <div class="hl"><div class="ico">📄</div><div><b>Hybrid ML-based SIEM framework</b><span>XGBoost + Isolation Forest + GraphSAGE with explainable risk scoring</span></div></div>
@@ -336,7 +336,7 @@
       <div class="callout">
         <h3>🔍 Open to opportunities</h3>
         <p>I'm looking for <b>Penetration Tester</b>, <b>Application Security</b> or <b>Security Engineering</b> roles where offensive skills and ML-driven detection meet, in Hyderabad or remote. I'm also happy to collaborate on research in <b>ML for intrusion detection</b> and <b>AI security</b>.</p>
-        <p>👉 <a href="mailto:gurrammanoj2003@gmail.com?subject=Opportunity%20for%20Manojkumar">Email me</a> or <a href="Manojkumar_Gurram_Resume.pdf">download my resume</a>.</p>
+        <p>👉 <a href="mailto:gurrammanoj2003@gmail.com?subject=Opportunity%20for%20Manojkumar">Email me</a> or <a href="resume.html">view my printable résumé</a>.</p>
         <ul class="tags"><li>Penetration Testing</li><li>AppSec</li><li>Detection Engineering</li><li>AI Security</li></ul>
       </div>
     </section>
@@ -348,7 +348,7 @@
         <li><time>2026</time><span>📄 Completed my research on a <b>Hybrid ML-based SIEM framework</b> for real-time threat detection under unseen attacks. <a href="#research">[Details]</a></span></li>
         <li><time>2025.10</time><span>🎉 Joined <b>TraceNetwork</b> as a Security Analyst doing client VAPT.</span></li>
         <li><time>2025</time><span>📚 Started <b>M.Tech in CSE</b> at CBIT, Hyderabad.</span></li>
-        <li><time>2025</time><span>🎓 Graduated <b>B.Tech CSE (Cyber Security)</b> from Sreenidhi Institute of Science and Technology, CGPA 8.2.</span></li>
+        <li><time>2025</time><span>🎓 Graduated <b>B.Tech CSE (Cyber Security)</b> from Sreenidhi Institute of Science and Technology, CGPA 8.1.</span></li>
         <li><time>2024.04</time><span>Wrapped up my SOC role at <b>Chaitanya Cyber Strix</b> after 30+ incident investigations.</span></li>
         <li><time>2023.11</time><span>🎉 Started as a <b>SOC Analyst</b> at Chaitanya Cyber Strix.</span></li>
       </ul>
@@ -497,14 +497,14 @@
     <section id="projects">
       <h2>Projects</h2>
       <div class="projects">
-        <!-- Replace href="https://github.com/else715" with each project's repo URL once it's on GitHub -->
+
         <article class="proj">
           <div class="body">
             <h3>AI-Enabled SIEM with an LLM Analyst Agent</h3>
             <p class="tagline">Detect, investigate and explain, with a human in the loop</p>
             <p>Four detection models (Random Forest, Transformer IDS, BiLSTM-Attention, Autoencoder) catch known, multi-stage and anomalous attacks. An LLM agent on Elasticsearch investigates each alert, pulls MITRE ATT&amp;CK and threat-intel context through RAG, and writes an explainable summary. Response actions need approval and are audit-logged.</p>
             <ul class="stack"><li>Python</li><li>ELK</li><li>ML</li><li>RAG</li><li>Docker</li></ul>
-            <div class="plinks"><a href="https://github.com/else715">Code</a></div>
+            <div class="plinks"><a href="https://github.com/else715/ai-siem-analyst">Read the case study</a></div>
           </div>
 <div class="demo"><span class="r">ALERT</span> #4821  risk <span class="n">0.91</span>
 models: RF <span class="s">✓</span> Transformer <span class="s">✓</span> AE <span class="s">✓</span>
@@ -515,6 +515,44 @@ movement (<span class="s">T1021</span>).
 Top features (SHAP): failed_logins,
 dst_port_entropy.
 <span class="k">action ›</span> isolate host? <span class="n">[awaiting approval]</span></div>
+        </article>
+
+        <article class="proj">
+          <div class="body">
+            <h3>ARTEX integration</h3>
+            <p class="tagline">Checking the evidence behind AI-generated reports</p>
+            <p>I deployed ARTEX with Docker Compose and connected NVIDIA-hosted models through an OpenAI-compatible API. During authorized assessments, I reviewed how well the generated reports supported their conclusions.</p>
+            <ul class="stack"><li>Docker Compose</li><li>NVIDIA NIM</li><li>LLM APIs</li></ul>
+            <div class="plinks"><a href="https://github.com/else715/artex-integration">Case study</a><a href="https://github.com/else715/artex-integration/blob/main/review.md">Review template</a></div>
+          </div>
+<div class="demo"><span class="k">Example report review</span>
+
+Claim      Control missing
+Evidence   No review recorded
+Decision   <span class="n">Unverified</span>
+
+<span class="k">Next step</span>
+Request the control record before
+assigning a risk rating.</div>
+        </article>
+
+        <article class="proj">
+          <div class="body">
+            <h3>ReconAI</h3>
+            <p class="tagline">LangGraph agent · In development</p>
+            <p>I’m building an agent to organize asset records for authorized assessments. The design preserves conflicting observations and lets a reviewer decide which records belong in the report.</p>
+            <ul class="stack"><li>Python</li><li>LangGraph</li><li>NVIDIA NIM</li></ul>
+            <div class="plinks"><a href="https://github.com/else715/reconai">Read the design notes</a></div>
+          </div>
+<div class="demo"><span class="k">Example scope review</span>
+
+A-01   Inventory lists Team A
+A-02   Service record lists Team B
+
+Owner  <span class="n">Disputed</span>
+Review Keep both source references.
+       Confirm ownership with a
+       reviewer before inclusion.</div>
         </article>
 
         <article class="proj">
@@ -541,7 +579,7 @@ dst_port_entropy.
             <p class="tagline">Every login attempt, watched live in Splunk</p>
             <p>A hashed-password login service that streams every auth event to Splunk HEC. Ten-plus detection rules and dashboards flag SQL injection, brute force and credential stuffing as they happen.</p>
             <ul class="stack"><li>Python</li><li>Flask</li><li>Splunk HEC</li></ul>
-            <div class="plinks"><a href="https://github.com/else715">Code</a></div>
+            
           </div>
 <div class="demo"><span class="d">12:04:11</span> login <span class="s">success</span> user=ravi
 <span class="d">12:04:15</span> login <span class="r">failure</span> user=admin
@@ -556,7 +594,7 @@ dst_port_entropy.
             <p class="tagline">From vulnerability to verified fix in under two hours</p>
             <p>CVSS-prioritized patching for 20+ Linux hosts with Ansible and Semaphore. Manual effort dropped 60% and remediation went from days to under two hours, with post-patch checks and audit logs.</p>
             <ul class="stack"><li>Ansible</li><li>Semaphore</li><li>Linux</li></ul>
-            <div class="plinks"><a href="https://github.com/else715">Code</a></div>
+            
           </div>
 <div class="demo"><span class="k">PLAY</span> [critical-cves] ********
 <span class="k">TASK</span> [apply security updates]
@@ -613,6 +651,7 @@ dst_port_entropy.
               <li>Average of 10+ actionable findings per engagement, including broken authentication, misconfigurations and exposed services.</li>
               <li>Findings rated with CVSS v3.x, mapped to MITRE ATT&amp;CK and OWASP, and delivered in 15+ client reports with prioritized remediation.</li>
               <li>Tested LLM-powered client features for prompt injection and data leakage.</li>
+              <li>Reviewed controls, collected evidence and documented gaps for ISO 27001 audits.</li>
             </ul>
           </details>
         </li>
@@ -635,6 +674,7 @@ dst_port_entropy.
     <section id="skills">
       <h2>Skills</h2>
       <dl class="skills">
+        <dt>AI agents</dt><dd>LangGraph, NVIDIA NIM, Ollama, OpenAI-compatible APIs, retrieval-augmented generation and tool orchestration</dd>
         <dt>Research</dt><dd>Ensemble learning, anomaly detection, graph neural networks (GraphSAGE), explainable AI (SHAP), RAG and LLM agents</dd>
         <dt>Offensive</dt><dd>Web &amp; API pentesting, network pentesting, Android app testing, LLM application security</dd>
         <dt>Defensive</dt><dd>SOC monitoring &amp; triage, incident investigation, threat intelligence, detection tuning, basic forensics</dd>
@@ -652,15 +692,16 @@ dst_port_entropy.
         <li>Certified Red Team Operations Management<span>CRTOM</span></li>
         <li>API Security &amp; OWASP API Top 10<span>API security fundamentals</span></li>
         <li>Google Cybersecurity Professional<span>Coursera</span></li>
-        <li>Jr Penetration Tester<span>TryHackMe</span></li>
+        <li>Ethical Hacker<span>Cisco</span></li>
+        <li>Jr Penetration Tester learning path<span>TryHackMe</span></li>
       </ul>
     </section>
 
     <section id="education">
       <h2>Education</h2>
       <ul class="edu">
-        <li><span class="when">2025 – now</span><div><b>M.Tech, Computer Science &amp; Engineering</b><br><span>Chaitanya Bharathi Institute of Technology, Hyderabad · CGPA 8.2</span></div></li>
-        <li><span class="when">2021 – 2025</span><div><b>B.Tech, CSE (Cyber Security)</b><br><span>Sreenidhi Institute of Science and Technology, Hyderabad · CGPA 8.2</span></div></li>
+        <li><span class="when">2025 – now</span><div><b>M.Tech, Computer Science &amp; Engineering</b><br><span>Chaitanya Bharathi Institute of Technology, Hyderabad · CGPA 8.1</span></div></li>
+        <li><span class="when">2021 – 2025</span><div><b>B.Tech, CSE (Cyber Security)</b><br><span>Sreenidhi Institute of Science and Technology, Hyderabad · CGPA 8.1</span></div></li>
       </ul>
     </section>
 
@@ -770,15 +811,16 @@ dst_port_entropy.
     var btn = document.getElementById('chatBtn'), box = document.getElementById('chat'), close = document.getElementById('chatClose');
     var msgs = document.getElementById('msgs'), form = document.getElementById('chatForm'), input = document.getElementById('chatIn'), quick = document.getElementById('quick');
     var faq = [
-      { k: ['research', 'paper', 'siem', 'xgboost', 'graphsage', 'ensemble', 'publication'], a: 'My research is a hybrid ML-based SIEM framework: XGBoost, Isolation Forest and GraphSAGE fused into one explainable risk score. On unseen attack families it reaches 83.77% F1 at a 0.69% false-positive rate. <a href="#research">See details</a>.' },
+      { k: ['project', 'github', 'built', 'build', 'agent', 'langgraph', 'reconai', 'artex', 'nim', 'siem'], a: 'I built an AI-enabled SIEM, integrated ARTEX with NVIDIA-hosted models and am developing ReconAI with LangGraph. <a href="#projects">Explore the three projects</a>.' },
+      { k: ['research', 'paper', 'xgboost', 'graphsage', 'ensemble', 'publication'], a: 'My research is a hybrid ML-based SIEM framework: XGBoost, Isolation Forest and GraphSAGE fused into one explainable risk score. On unseen attack families it reaches 83.77% F1 at a 0.69% false-positive rate. <a href="#research">See details</a>.' },
       { k: ['experience', 'work', 'job', 'tracenetwork', 'current', 'soc'], a: "I'm a Security Analyst at TraceNetwork (since Oct 2025), running VAPT for 15+ client web apps, APIs and networks. Before that I was a SOC Analyst at Chaitanya Cyber Strix. <a href=\"#experience\">Timeline</a>." },
-      { k: ['skill', 'tool', 'burp', 'stack', 'python'], a: 'Burp Suite, Nmap, Nessus, Nuclei, Metasploit and ffuf on the offensive side; Splunk and ELK for detection; Python, Bash and SQL for code; plus ML work with ensembles, GNNs and SHAP. <a href="#skills">Full list</a>.' },
-      { k: ['cert', 'oscp', 'certification'], a: 'Practical Ethical Hacking (TCM), CNSP, CRTOM, API Security & OWASP API Top 10, Google Cybersecurity and TryHackMe Jr Penetration Tester. <a href="#certs">All certifications</a>.' },
+      { k: ['skill', 'tool', 'burp', 'stack', 'python'], a: 'LangGraph, NVIDIA NIM and Ollama for agent workflows, Burp Suite, Nmap, Nessus, Nuclei, Metasploit and ffuf on the offensive side; Splunk and ELK for detection; Python, Bash and SQL for code; plus ML work with ensembles, GNNs and SHAP. <a href="#skills">Full list</a>.' },
+      { k: ['cert', 'oscp', 'certification'], a: 'Practical Ethical Hacking (TCM), Cisco Ethical Hacker, CNSP, CRTOM, API Security & OWASP API Top 10, Google Cybersecurity and TryHackMe Jr Penetration Tester. <a href="#certs">All certifications</a>.' },
       { k: ['hire', 'hiring', 'available', 'open', 'role', 'opportunit', 'job'], a: "Yes, I'm open to Penetration Tester, AppSec and security engineering roles in Hyderabad or remote. <a href=\"mailto:gurrammanoj2003@gmail.com\">Email me</a>." },
       { k: ['contact', 'email', 'mail', 'linkedin', 'reach'], a: 'Email gurrammanoj2003@gmail.com or find me on <a href="https://linkedin.com/in/manoj-kumar-gurram-05166b255/">LinkedIn</a>.' },
-      { k: ['resume', 'cv'], a: 'Here it is: <a href="Manojkumar_Gurram_Resume.pdf">download my resume (PDF)</a>.' },
-      { k: ['project', 'github', 'built', 'build'], a: 'Highlights: an AI-enabled SIEM with an LLM analyst agent, a cybersecurity dashboard, a Flask login monitored in Splunk, and Ansible patch automation. <a href="#projects">Projects</a>.' },
-      { k: ['study', 'education', 'mtech', 'degree', 'college', 'cbit'], a: "I'm doing an M.Tech in CSE at CBIT, Hyderabad, after a B.Tech in CSE (Cyber Security) from Sreenidhi Institute (CGPA 8.2). <a href=\"#education\">Education</a>." },
+      { k: ['resume', 'cv'], a: 'Here it is: <a href="resume.html">view my printable résumé</a>.' },
+
+      { k: ['study', 'education', 'mtech', 'degree', 'college', 'cbit'], a: "I'm doing an M.Tech in CSE at CBIT, Hyderabad, after a B.Tech in CSE (Cyber Security) from Sreenidhi Institute (CGPA 8.1). <a href=\"#education\">Education</a>." },
       { k: ['llm', 'ai security', 'prompt', 'injection'], a: 'I test LLM-powered features for prompt injection, indirect injection through documents, and data leakage, both at work and in my own projects.' }
     ];
     var chips = ['Your research?', 'Current role?', 'Skills', 'Are you hiring-ready?', 'Resume'];
