@@ -538,6 +538,26 @@ assigning a risk rating.</div>
 
         <article class="proj">
           <div class="body">
+            <h3>Agentic Penetration Testing with ARTEX</h3>
+            <p class="tagline">Authorized DVWA lab · November 2026 · Case study</p>
+            <p>I used ARTEX to conduct a human-supervised assessment of a customized, intentionally vulnerable DVWA lab. The assessment documented 29 findings across 36 mapped endpoints and examined five attack chains. I reviewed the evidence, negative results and limitations, separating observed behavior from potential impact.</p>
+            <ul class="stack"><li>ARTEX</li><li>DVWA</li><li>Playwright</li><li>Python</li><li>VAPT</li></ul>
+            <div class="plinks"><a href="https://github.com/else715/artex-agentic-pentest">Read the case study</a><a href="https://github.com/else715/artex-agentic-pentest/blob/main/docs/findings.md">Findings</a><a href="https://github.com/else715/artex-agentic-pentest/blob/main/docs/evidence-review.md">Evidence review</a></div>
+          </div>
+<div class="demo"><span class="k">DVWA lab assessment</span>
+
+Findings  <span class="n">29</span>    Endpoints  <span class="n">36</span>
+Critical  <span class="r">13</span>    High        <span class="n">7</span>
+Medium     8    Low         1
+
+<span class="k">Review</span>  5 reported attack chains
+         Negative results retained
+         Destructive reset not run
+<span class="s">Human review of evidence</span></div>
+        </article>
+
+        <article class="proj">
+          <div class="body">
             <h3>ReconAI</h3>
             <p class="tagline">LangGraph agent · In development</p>
             <p>I’m building an agent to organize asset records for authorized assessments. The design preserves conflicting observations and lets a reviewer decide which records belong in the report.</p>
@@ -811,7 +831,7 @@ Review Keep both source references.
     var btn = document.getElementById('chatBtn'), box = document.getElementById('chat'), close = document.getElementById('chatClose');
     var msgs = document.getElementById('msgs'), form = document.getElementById('chatForm'), input = document.getElementById('chatIn'), quick = document.getElementById('quick');
     var faq = [
-      { k: ['project', 'github', 'built', 'build', 'agent', 'langgraph', 'reconai', 'artex', 'nim', 'siem'], a: 'I built an AI-enabled SIEM, integrated ARTEX with NVIDIA-hosted models and am developing ReconAI with LangGraph. <a href="#projects">Explore the three projects</a>.' },
+      { k: ['project', 'github', 'built', 'build', 'agent', 'langgraph', 'reconai', 'artex', 'nim', 'siem'], a: 'I built an AI-enabled SIEM, integrated ARTEX with NVIDIA-hosted models, documented an agentic penetration testing case study using ARTEX in an authorized DVWA lab, and am developing ReconAI with LangGraph. <a href="#projects">Explore the projects</a>.' },
       { k: ['research', 'paper', 'xgboost', 'graphsage', 'ensemble', 'publication'], a: 'My research is a hybrid ML-based SIEM framework: XGBoost, Isolation Forest and GraphSAGE fused into one explainable risk score. On unseen attack families it reaches 83.77% F1 at a 0.69% false-positive rate. <a href="#research">See details</a>.' },
       { k: ['experience', 'work', 'job', 'tracenetwork', 'current', 'soc'], a: "I'm a Security Analyst at TraceNetwork (since Oct 2025), running VAPT for 15+ client web apps, APIs and networks. Before that I was a SOC Analyst at Chaitanya Cyber Strix. <a href=\"#experience\">Timeline</a>." },
       { k: ['skill', 'tool', 'burp', 'stack', 'python'], a: 'LangGraph, NVIDIA NIM and Ollama for agent workflows, Burp Suite, Nmap, Nessus, Nuclei, Metasploit and ffuf on the offensive side; Splunk and ELK for detection; Python, Bash and SQL for code; plus ML work with ensembles, GNNs and SHAP. <a href="#skills">Full list</a>.' },
